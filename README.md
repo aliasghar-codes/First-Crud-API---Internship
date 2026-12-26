@@ -10,13 +10,13 @@ A simple CRUD API for managing tasks, built with Node.js and Express.js. It has 
 
 ## Install and run
 
-Requirements: [Node.js](https://nodejs.org) 18 or newer
+Requirements: [Node.js](https://nodejs.org) 22 or newer
 
 ```bash
 git clone https://github.com/aliasghar-codes/First-Crud-API---Internship.git
 cd First-Crud-API---Internship
 npm install
-npm run dev
+npm run start
 ```
 
 The server will run on http://localhost:3000 by default.  
